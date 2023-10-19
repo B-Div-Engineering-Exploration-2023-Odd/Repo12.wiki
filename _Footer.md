@@ -1,4 +1,4 @@
-1. # Problem Definition
+**1. # Problem Definition
 
 # Need Statement:
 ###   We are making a horizontal stacking bot which works automatically in stacking the items sideways , which works for at least 2 hour and charged though c pin and the dimension for this are 2ftX2ft. has the ability to pick and drop the objects from one alocated place to another . It gives indication through beeping. The time period for this project is three months and the budget is 4000.
@@ -83,13 +83,13 @@ td
 <body>
 <!--StartFragment-->
 
-SL NO| Questions                         |Answers   |     Objective/   constraint/   Function |
-1. | what   will be the size of the bot ? | 2ftX2ft| Constraint
-2. | what should be the battery life of   the bot? | should   run for long time | objective
-3. | what   should be the budget of the project ? | Rs4000 | constraint
-4. | what   time do we have to make the project ? | 3months | constraint
-5. | what   will be the path on which the bot will move? | Outdoor and indoor | objective
-6. | do   you want to be compatible ? | Yes it should be compatible and   handy | objective
+ SL NO| Questions                         |Answers   |     Objective/   constraint/   Function |
+ 1. | what   will be the size of the bot ? | 2ftX2ft| Constraint
+ 2. | what should be the battery life of   the bot? | should   run for long time | objective
+ 3. | what   should be the budget of the project ? | Rs4000 | constraint
+ 4. | what   time do we have to make the project ? | 3months | constraint
+ 5. | what   will be the path on which the bot will move? | Outdoor and indoor | objective
+ 6. | do   you want to be compatible ? | Yes it should be compatible and   handy | objective
 
 
 
@@ -171,12 +171,12 @@ td
 
 
 
-7. | what   should be the weight of the object it will carry ? | Max200gm | constraint|
-8. | by   what means the bot will be operated? | Remote control | objective
-9. | what   type of sensor do you need ? | IR sensor | function
-10. | what   type of charging mode do you want ? | C pin | objective
-11. | what   will be the size of gripper? | 10.5cm | constraint
-12. | what   will be the type of indication the bot will give? | Beep | function
+ 7. | what   should be the weight of the object it will carry ? | Max200gm | constraint|
+ 8. | by   what means the bot will be operated? | Remote control | objective
+ 9. | what   type of sensor do you need ? | IR sensor | function
+ 10. | what   type of charging mode do you want ? | C pin | objective
+ 11. | what   will be the size of gripper? | 10.5cm | constraint
+ 12. | what   will be the type of indication the bot will give? | Beep | function
 
 
 
@@ -240,9 +240,8 @@ td
 <!--StartFragment-->
 
 
-
-13. | How   will it react to an obstacle when it comes in its way? | Give an   indication and take diversion | function|
-14. | Do   you want it to be connected it to be your phone? | Yes | objective
+ 13. | How   will it react to an obstacle when it comes in its way? | Give an   indication and take diversion | function|
+ 14. | Do   you want it to be connected it to be your phone? | Yes | objective
 
 
 
