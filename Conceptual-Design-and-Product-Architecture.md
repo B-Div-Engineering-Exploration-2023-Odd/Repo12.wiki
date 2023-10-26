@@ -1,28 +1,28 @@
-2.1 Establishing Functions
+**2.1 Establishing Functions**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/440b4073-8605-485a-a405-9046565ca435)
 
-2.2 Function Tree
+**2.2 Function Tree**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/d98859d5-c67a-4e0e-839d-dae839800554)
 
-2.3 Functional Clustering 
+**2.3 Functional Clustering** 
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/bca982ab-68e7-476d-b18a-00f72413f448)
 
-2.4 Sub-Systems Identified 
+**2.4 Sub-Systems Identified** 
 
 1. Sensing
 2. Movement
 3. Object Gripper
 4. Indication
 
-2.5 Establishing Means-Morphological Chart
+**2.5 Establishing Means-Morphological Chart**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/b7494b9c-5a76-4cdd-a878-971ff5443781)
 
-2.6 Concept Generation 
+**2.6 Concept Generation **
 
-2.6.1 Concept 1:
+**2.6.1 Concept 1:**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/85969da9-14f1-4c36-8f0d-2a086dc84aed)
