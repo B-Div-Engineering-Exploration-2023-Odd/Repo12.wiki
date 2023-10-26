@@ -1,7 +1,7 @@
-Need Statement
-To prepare a stacking bot that stacks objects horizontally coming from a conveyer belt.
+**Need Statement**
+**To prepare a stacking bot that stacks objects horizontally coming from a conveyer belt.**
  
-1.1 Question and Answer
+**1.1 Question and Answer**
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -790,30 +790,30 @@ Do you want it to be connected it to be your phone? | yes | objective
 
 </html>
 
-1.2 Basic Survey and Requirements
+**1.2 Basic Survey and Requirements**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/bcf8c8b9-8583-439c-8495-234262a9b9fb)
 
-1.3 Identifying Clients Objectives
+**1.3 Identifying Clients Objectives**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/89094301-56eb-496c-9fb2-dac9624227f0)
 
-Problem Definition(1.1)
+**Problem Definition(1.1)**
 
 Design a semi-automatic stacking bot that works for maximum hours that is connected to mobile phone and is user-friendly and compatible.
 
-1.4 Identifying Constraints
+**1.4 Identifying Constraints**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/038cc236-dfe3-4aa7-8ee5-f76b706be791)
 
-Problem Definition(1.2)
+**Problem Definition(1.2)**
  
 Design a semi-automatic stacking bot that works for maximum hours that is connected to mobile phone and is user-friendly and compatible. The size of the bot should not exceed 2ftX2ft,the gripper size should not exceed 10.5cm as it will carry the object of size 10cmX10cmX10cm.It should run on its allocated path with the object of weight 200gm,it will be charged through C-pin charger and the budget for the bot will be Rs4000.
 
-1.5 Establish Functions
+**1.5 Establish Functions**
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/b88fae8a-ccf7-40b9-9880-dc3cd20d7df6)
 
-Problem Definiton(1.3)
+**Problem Definiton(1.3)**
 
 Design a semi-automatic stacking bot that works for maximum hours that is connected to mobile phone and is user-friendly and compatible. The size of the bot should not exceed 2ftX2ft, the gripper size should not exceed 10.5cm as it will carry the object of size 10cmX10cmX10cm.It should run on its allocated path with the object of weight 200gm, it will be charged through C-pin charger and the budget for the bot will be Rs4000. The bot will show types of movements by accepting a command through remote control. It will sense the object through sensors and identify the obstacle. It tackles the obstacle by taking diversions and gives indications.
