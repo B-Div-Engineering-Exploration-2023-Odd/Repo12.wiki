@@ -21,7 +21,7 @@
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/b7494b9c-5a76-4cdd-a878-971ff5443781)
 
-**2.6 Concept Generation **
+**2.6 Concept Generation**
 
 **2.6.1 Concept 1:**
 
