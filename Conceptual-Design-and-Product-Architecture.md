@@ -30,3 +30,6 @@
 **2.6.2 Concept 2:**
 
 ![IMG-20231026-WA0005](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/c77a90f5-9d8c-4c85-9175-27fad5cd33cf)
+
+2.6.2 Concept 3:
+![IMG_20231026_212559](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/145680564/d578a967-c468-4a27-a6aa-e644d934cf63)
