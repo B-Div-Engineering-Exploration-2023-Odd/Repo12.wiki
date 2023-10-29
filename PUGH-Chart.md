@@ -99,7 +99,6 @@ Machine performance | 7
 xmlns="http://www.w3.org/TR/REC-html40">
 
 <head>
-
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -165,7 +164,6 @@ td
 	padding-top:3.6pt;
 	padding-right:7.2pt;}
 -->
-
 </head>
 
 <body>
@@ -175,14 +173,14 @@ td
 
 Design objective | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
-Safety | 9 | Datum |   |   |  
-Ease of use | 8 | Datum |   |   |  
-Machine Performance | 7 | Datum |   |   |  
-Use of standard parts | 6 | Datum |   |   |  
-Cost | 9 | Datum |   |   |  
-Score(+) |   | 0 |   |   |  
-Score(-) |   | 0 |   |   |  
-Total |   | 0 |   |   |  
+Safety | 9 | Datum | ++ | + | ++
+Ease of use | 8 | Datum | + | ++ | +
+Machine Performance | 7 | Datum | + | - | --
+Use of standard parts | 6 | Datum | + | -- | +
+Cost | 9 | Datum | + | -- | +
+Score(+) |   | 0 | 39 | 17 | 32
+Score(-) |   | 0 | 0 | 22 | 7
+Total |   | 0 | 39 | -5 | -25
 
 
 
@@ -190,6 +188,7 @@ Total |   | 0 |   |   |  
 </body>
 
 </html>
+
 
 ## Justification for the score given:
 
@@ -271,26 +270,21 @@ td
 
 Design Number | Objective | Score Allocated | Justification for   the score
 -- | -- | -- | --
-1 | Safety |   |  
-  | Ease of Use |   |  
-  | Portability |   |  
-  | Cost |   |  
-  | Maintaince |   |  
-2 | Safety |   |  
-  | Ease of Use |   |  
-  | Portability |   |  
-  | Cost |   |  
-  | Maintaince |   |  
-3 | Safety |   |  
-  | Ease of Use |   |  
-  | Portability |   |  
-  | Cost |   |  
-  | Maintaince |   |  
-4 | Safety |   |  
-  | Ease of Use |   |  
-  | Portability |   |  
-  | Cost |   |  
-  | Maintaince |   |  
+1 | Safety | 18 | The gripper are directly connected   to the sensors
+  | Ease of Use | 8 | It is controlled by the user
+  | Use of standard parts | 6 | the   grippers should be well developed once , the rods should be capable of   lifting heavy objects as per the user need
+  | Cost | 9 | It consists of sensors and   batteries
+  | Machine performance | 7 | The grippers are of high version
+2 | Safety | 18 | the   grippers are connected to the main body , the grippers consists of soft   material and also consists of sensors which handle the object very gently
+  | Ease of Use | 16 | It is complety   manual
+  | Use of standard parts | 6 | sensors   and grippers should be good
+  | Cost | 9 | It consists of sensors and   batteries
+  | Machine performance | 7 | the   machines doesn't contain developed gadgets
+3 | Safety | 18 | The grippers are of high version
+  | Ease of Use | 8 | It is semi automatic
+  | Use of standard parts | 6 | it   consist of sensors , monitors
+  | Cost | 9 | It consists of sensors and   batteries
+  | Machine performance | 7 | It’s machine performance is good,and battery backup is excellent
 
 
 
@@ -298,4 +292,5 @@ Design Number | Objective | Score Allocated | Justification for   the score
 </body>
 
 </html>
+
 
