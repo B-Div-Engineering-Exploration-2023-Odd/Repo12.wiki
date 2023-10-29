@@ -171,16 +171,16 @@ td
 
 
 
-Design objective | Weights | Design 1 | Design 2 | Design 3 | Design 4
--- | -- | -- | -- | -- | --
-Safety | 9 | Datum | ++ | + | ++
-Ease of use | 8 | Datum | + | ++ | +
-Machine Performance | 7 | Datum | + | - | --
-Use of standard parts | 6 | Datum | + | -- | +
-Cost | 9 | Datum | + | -- | +
-Score(+) |   | 0 | 39 | 17 | 32
-Score(-) |   | 0 | 0 | 22 | 7
-Total |   | 0 | 39 | -5 | -25
+Design objective | Weights | Design 1 | Design 2 | Design 3
+-- | -- | -- | -- | --
+Safety | 9 | Datum | + | ++
+Ease of use | 8 | Datum | ++ | +
+Machine Performance | 7 | Datum | - | --
+Use of standard parts | 6 | Datum | -- | +
+Cost | 9 | Datum | -- | +
+Score(+) |   | 0 | 17 | 32
+Score(-) |   | 0 | 22 | 7
+Total |   | 0 | -5 | -25
 
 
 
