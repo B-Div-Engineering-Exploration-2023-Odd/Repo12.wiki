@@ -293,4 +293,9 @@ Design Number | Objective | Score Allocated | Justification for   the score
 
 </html>
 
+2-D Sketch
+
+![Screenshot (168)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/145680564/2aa3f1d6-6131-42a0-b2da-6a97daba0956)
+
+
 
