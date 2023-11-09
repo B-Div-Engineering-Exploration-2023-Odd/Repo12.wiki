@@ -21,6 +21,9 @@ Gripper 2D Model
 
 Wheel 2D Model
 
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/5d6982b4-207e-4bb7-9caa-128be408e1e0)
+
+
 
 
 
