@@ -122,42 +122,22 @@ td
 	mso-background-source:auto;
 	mso-pattern:auto;}
 .oa1
-	{border-top:1.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:3.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#4F81BD;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
+	{border:1.0pt solid black;
+	vertical-align:middle;
+	padding-bottom:2.96pt;
+	padding-left:6.42pt;
+	padding-top:2.96pt;
+	padding-right:6.42pt;}
 .oa2
-	{border-top:3.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:1.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#D0D8E8;
-	mso-pattern:auto none;
+	{border:1.0pt solid black;
+	text-align:center;
 	vertical-align:top;
 	padding-bottom:3.6pt;
 	padding-left:7.2pt;
 	padding-top:3.6pt;
 	padding-right:7.2pt;}
 .oa3
-	{border:1.0pt solid white;
-	background:#E9EDF4;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa4
-	{border:1.0pt solid white;
-	background:#D0D8E8;
-	mso-pattern:auto none;
+	{border:1.0pt solid black;
 	vertical-align:top;
 	padding-bottom:3.6pt;
 	padding-left:7.2pt;
@@ -171,16 +151,16 @@ td
 
 
 
-Design objective | Weights | Design 1 | Design 2 | Design 3
--- | -- | -- | -- | --
-Safety | 9 | Datum | + | ++
-Ease of use | 8 | Datum | ++ | +
-Machine Performance | 7 | Datum | - | --
-Use of standard parts | 6 | Datum | -- | +
-Cost | 9 | Datum | -- | +
-Score(+) |   | 0 | 17 | 32
-Score(-) |   | 0 | 22 | 7
-Total |   | 0 | -5 | -25
+Design objective | Weights | Design 1 | Design 2 | Design 3 | Design 4
+-- | -- | -- | -- | -- | --
+Safety | 9 | Datum | + | ++ | ++
+Ease of use | 8 | Datum | ++ | + | ++
+Machine Performance | 7 | Datum | - | -- | +
+Use of standard parts | 6 | Datum | -- | + | -
+Cost | 9 | Datum | -- | + | +
+Score(+) |   | 0 | 17 | 32 | 50
+Score(-) |   | 0 | 22 | 7 | 6
+Total |   | 0 | -5 | -25 | 44
 
 
 
@@ -189,6 +169,7 @@ Total |   | 0 | -5 | -25
 
 </html>
 
+	
 
 ## Justification for the score given:
 
