@@ -200,42 +200,14 @@ td
 	mso-background-source:auto;
 	mso-pattern:auto;}
 .oa1
-	{border-top:1.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:3.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#4F81BD;
-	mso-pattern:auto none;
-	vertical-align:top;
+	{border:1.0pt solid black;
+	vertical-align:middle;
 	padding-bottom:3.6pt;
-	padding-left:7.2pt;
+	padding-left:7.8pt;
 	padding-top:3.6pt;
-	padding-right:7.2pt;}
+	padding-right:7.8pt;}
 .oa2
-	{border-top:3.0pt solid white;
-	border-right:1.0pt solid white;
-	border-bottom:1.0pt solid white;
-	border-left:1.0pt solid white;
-	background:#D0D8E8;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa3
-	{border:1.0pt solid white;
-	background:#E9EDF4;
-	mso-pattern:auto none;
-	vertical-align:top;
-	padding-bottom:3.6pt;
-	padding-left:7.2pt;
-	padding-top:3.6pt;
-	padding-right:7.2pt;}
-.oa4
-	{border:1.0pt solid white;
-	background:#D0D8E8;
-	mso-pattern:auto none;
+	{border:1.0pt solid black;
 	vertical-align:top;
 	padding-bottom:3.6pt;
 	padding-left:7.2pt;
@@ -249,23 +221,28 @@ td
 
 
 
-Design Number | Objective | Score Allocated | Justification for   the score
+Design Number | Objective | Score Allocated | Justification for the score
 -- | -- | -- | --
 1 | Safety | 18 | The gripper are directly connected   to the sensors
   | Ease of Use | 8 | It is controlled by the user
-  | Use of standard parts | 6 | the   grippers should be well developed once , the rods should be capable of   lifting heavy objects as per the user need
+  | Use of standard parts | 6 | the grippers should be well   developed once , the rods should be capable of lifting heavy objects as per   the user need
   | Cost | 9 | It consists of sensors and   batteries
   | Machine performance | 7 | The grippers are of high version
-2 | Safety | 18 | the   grippers are connected to the main body , the grippers consists of soft   material and also consists of sensors which handle the object very gently
-  | Ease of Use | 16 | It is complety   manual
-  | Use of standard parts | 6 | sensors   and grippers should be good
+2 | Safety | 18 | the grippers are connected to the   main body , the grippers consists of soft material and also consists of   sensors which handle the object very gently
+  | Ease of Use | 16 | It is complety manual
+  | Use of standard parts | 6 | sensors and grippers should be good
   | Cost | 9 | It consists of sensors and   batteries
-  | Machine performance | 7 | the   machines doesn't contain developed gadgets
+  | Machine performance | 7 | the machines doesn't contain   developed gadgets
 3 | Safety | 18 | The grippers are of high version
   | Ease of Use | 8 | It is semi automatic
-  | Use of standard parts | 6 | it   consist of sensors , monitors
+  | Use of standard parts | 6 | it consist of sensors , monitors
   | Cost | 9 | It consists of sensors and   batteries
-  | Machine performance | 7 | It’s machine performance is good,and battery backup is excellent
+  | Machine performance | 7 | It’s machine performance is good,and   battery backup is excellent
+4 | Safety | 18 | It is very safe as it is simple   model
+  | Ease of Use | 16 | Simple model hence it is very easy   to use
+  | Use of standard parts | 6 | Very less standard parts are used
+  | Cost | 9 | It is very cost efficient
+  | Machine performance |   | It is very efficient machine
 
 
 
@@ -274,9 +251,6 @@ Design Number | Objective | Score Allocated | Justification for   the score
 
 </html>
 
-2-D Sketch
-
-![Screenshot (168)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/145680564/2aa3f1d6-6131-42a0-b2da-6a97daba0956)
 
 
 
