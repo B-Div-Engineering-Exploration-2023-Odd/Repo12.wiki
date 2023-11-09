@@ -19,7 +19,7 @@
 
 **2.5 Establishing Means-Morphological Chart**
 
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/b7494b9c-5a76-4cdd-a878-971ff5443781)
+![Morphological chart](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo12/assets/146207575/6d581d5a-a9cd-440a-9e02-deea5bfb7c94)
 
 **2.6 Concept Generation**
 
